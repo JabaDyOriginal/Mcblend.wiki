@@ -29,7 +29,7 @@ Optional:
 4. Subdivisions - the number of clouds decreases, but their size increases
 > Subdivision can be from 1 to 6
 5. Possibility to change material
-6. You can choose seeds
+6. You can change the seed of random clouds generator
 7. Choice between how they will look, flat _(2D)_ or 3D
 
 # Materials
