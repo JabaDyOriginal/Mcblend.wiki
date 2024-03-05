@@ -29,7 +29,7 @@ Optional:
 4. Subdivisions - the number of clouds decreases, but their size increases
 5. Possibility to change material
 6. You can choose seeds
-7. choice between how they will look, flat_(2D)_ or 3D
+7. choice between how they will look, flat _(2D)_ or 3D
 8. Raycast camera culling
 9. Backface culling
 
