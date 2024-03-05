@@ -31,8 +31,6 @@ Optional:
 5. Possibility to change material
 6. You can choose seeds
 7. Choice between how they will look, flat _(2D)_ or 3D
-8. Raycast camera culling
-9. Backface culling
 
 # Materials
 ## Upgraded Materials
