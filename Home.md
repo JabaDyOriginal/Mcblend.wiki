@@ -47,8 +47,11 @@ Upgrade materials button replaces materials with another materials (These pairs 
 3. Now you need to exclude blocks that have similar names, otherwise the upgrade material will work on them too. For example:
 
 "Lantern": {
+
 "Original Material": "lantern",
+
 "Upgraded Material": "Upgraded Lantern",
+
 "Exclude": "soul_lantern, redstone_lamp, sea_lantern"
 
 * Keep in mind that "Material that will be replaced" is a keyword to find material, so it can cause some miss replacement
