@@ -20,6 +20,19 @@ Optional:
 
 * Create Clouds (Bool) - This will add clouds above the scene
 
+### What can you do with clouds?
+1. Layer count - creates additional clouds at different heights.
+    You can control their location.
+2.  Density factor
+    Layer count will also be affected by this function.
+3.  Offset clouds
+4.  Subdivisions - the clouds are on a plane, so the subdivision fulfills its function
+5.  Possibility to change material
+6.  You can choose seeds
+7.  Choice between 2D and 3D
+8.  Raycast camera culling
+9.  Backface culling
+
 # Materials
 ## Upgraded Materials
 ### What is upgraded materials and what does it do ?
