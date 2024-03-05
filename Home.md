@@ -39,16 +39,23 @@ Upgraded Materials - is a feature that replace one material with another (By def
 Upgrade materials button replaces materials with another materials (These pairs of materials are in Data.py)
 
 ### How to make custom upgraded materials ?
-1. Fist of all you need to make your material in Mcblend > Materials > materials.blend
-2. Then go to Data.py and in Materials_Array write the name of original material that will be replaced, and the name of your material that will replace original material. This is how it should look like: "Original Material Name": "My Material Name"
+1. First of all you need to make your material in Mcblend > Materials > materials.blend
+2. Then go to Data.py and in Materials_Array write the name of original material that will be replaced, then the name of the material of the block/item, after that we write the name of the material that will be replaced with. This is what it looks like:
+
+    "Lantern": {
+
+        "Original Material": "lantern",
+
+        "Upgraded Material": "{your material}",
+
 3. Now you need to exclude blocks that have similar names, otherwise the upgrade material will work on them too. For example:
 
-"Lantern": {
+    "Lantern": {
 
-"Original Material": "lantern",
+        "Original Material": "lantern",
 
-"Upgraded Material": "Upgraded Lantern",
+        "Upgraded Material": "{your material}",
 
-"Exclude": "soul_lantern, redstone_lamp, sea_lantern"
+        "Exclude": "soul_lantern, redstone_lamp, sea_lantern"
 
 * Keep in mind that "Material that will be replaced" is a keyword to find material, so it can cause some miss replacement
