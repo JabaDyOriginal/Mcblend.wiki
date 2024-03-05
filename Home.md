@@ -42,6 +42,8 @@ Upgrade materials button replaces materials with another materials (These pairs 
 1. First of all you need to make your material in Mcblend > Materials > materials.blend
 2. Then go to Data.py and in Materials_Array write the name of original material that will be replaced, then the name of the material of the block/item, after that we write the name of the material that will be replaced with. This is what it looks like:
 
+}
+
     "Lantern": {
 
         "Original Material": "lantern",
@@ -49,6 +51,8 @@ Upgrade materials button replaces materials with another materials (These pairs 
         "Upgraded Material": "{your material}",
 
 3. Now you need to exclude blocks that have similar names, otherwise the upgrade material will work on them too. For example:
+
+}
 
     "Lantern": {
 
