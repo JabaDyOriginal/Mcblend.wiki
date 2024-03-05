@@ -24,7 +24,7 @@ Optional:
 1. Layer count - creates additional clouds at different heights.
 > You can control their location.
 2. Density factor
-> Layer count will also be affected by this function.
+> This setting controls the amount of clouds
 3. Offset clouds
 4. Subdivisions - the number of clouds decreases, but their size increases
 > Subdivision can be from 1 to 6
