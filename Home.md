@@ -49,5 +49,7 @@ Upgrade materials button replaces materials with another materials (These pairs 
  `"Original Material": "lantern",`
  `"Upgraded Material": "Upgraded Lantern",`
  `"Exclude": "soul_lantern, redstone_lamp, sea_lantern"`
+***
+
 
 * Keep in mind that "Material that will be replaced" is a keyword to find material, so it can cause some miss replacement
